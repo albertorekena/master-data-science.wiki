@@ -1,4 +1,4 @@
-1. [Objetivo](#objetivo)
+1. [Objetivo](https://github.com/albertorekena/master-data-science/wiki/Objetivo)
 2. [Adquisición de los Datos](#adquisicion-de-los-datos)
 3. [Análisis Exploratorio](#analisis-exploratorio)
 4. [Preparación DataFrame Base](#preparacion-dataframe-base)
