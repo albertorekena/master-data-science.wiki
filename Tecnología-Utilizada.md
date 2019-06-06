@@ -9,4 +9,4 @@ A partir de un equipo con SO Windows 10 se ha instalado una máquina virtual en 
     * matplotlib → Creación de gráficos
     * fbprophet → Realización de predicciones con Prophet
     * statsmodels → Utilización de métricas para evaluación
-* Tableu para la visualización avanzada de datos.
+* Tableu para la visualización avanzada de datos, la cual se puede consultar [aquí](https://public.tableau.com/profile/francisco8127#!/vizhome/TFM_15596026390350/Historia1?publish=yes)
