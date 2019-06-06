@@ -1,6 +1,6 @@
 Los datos utilizados en este proyecto tienen su origen en una empresa real, sin embargo *han sido transformados para mantener la privacidad*.
 
-En cuanto a los datos originales, sólo están disponibles para ciertos usuarios internos. La descarga de los mismos se realizando peticiones desde una web interna a una base de datos tipo MongoDB, especificando el país y el rango de fechas. El resultado de las peticiones generan ficheros de tipo csv.
+En cuanto a los datos originales, sólo están disponibles para ciertos usuarios internos. La descarga de los mismos se realizando peticiones desde una web interna a una base de datos tipo MongoDB, especificando el país y el rango de fechas. El resultado final de las peticiones generan ficheros de tipo csv.
 
 Las variables que finalmente se seleccionaron para la realizar este proyecto son:
 
