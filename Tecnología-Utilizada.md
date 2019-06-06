@@ -1,6 +1,6 @@
 A partir de un equipo con SO Windows 10 se ha instalado una máquina virtual en la cual se ha realizado la totalidad del proyecto en un SO Ubuntu (Linux). Así, se ha utilizado:
 * Linux shell para el primer manejo de ficheros y exploración superficial de los mismos.
-* Python como lenguaje principal para el procesado de datos y obtención de predicciones. Se ha utilizado Jupyter Notebook de una suite Conda para crear y ejecutar el código. Los notebooks creados se pueden consultar aquí. Las librerías principales utilizadas han sido:
+* Python como lenguaje principal para el procesado de datos y obtención de predicciones. Se ha utilizado Jupyter Notebook de una suite Conda para crear y ejecutar el código. Los notebooks creados se pueden consultar [aquí](https://github.com/albertorekena/master-data-science/tree/master/Notebooks). Las librerías principales utilizadas han sido:
     * os → Manejo de ficheros
     * numpy → Utilización de arrays y operaciones con los mismos
     * pandas → Utilización de dataframes y operaciones con los mismos
