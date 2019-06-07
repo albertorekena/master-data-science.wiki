@@ -9,7 +9,7 @@ Los datos de partida de este proyecto se encuentran alojados en el directorio [O
     * Weight → Peso del envío
     * Volumetric Weight → Peso volumétrico del envío
 
-Una vez creado un único dataframe a partir de todos estos datos originales, se en él realizan básicamente 2 acciones:
+Una vez creado un único dataframe a partir de todos estos datos originales, se realizan en él básicamente 2 acciones:
 * Sustitución de NaN's de la variable 'Startclock Day', utilizando el método ffill, se rellena con la fecha del registro anterior.
 * Eliminamos todos los registros con fecha superior a '2019-04-01' de la variable 'Startclock Day', puesto que son envíos recolocados y distorsionan la información que podamos obtener del dataset.
 
