@@ -17,3 +17,4 @@ Al mismo tiempo, el core de Prophet:
 
 ## 3. Modelado Analyst-in-the-Loop
 ![](https://github.com/albertorekena/master-data-science/blob/master/images/Analyst-in-the-Loop.png =343x277)
+<img src="https://github.com/albertorekena/master-data-science/blob/master/images/Analyst-in-the-Loop.png" width="343" height="277">
