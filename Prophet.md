@@ -16,4 +16,4 @@ Al mismo tiempo, el core de Prophet:
 * Tiene en cuenta las vacaciones propias del país del que se está realizando la predicción.
 
 ## 3. Modelado Analyst-in-the-Loop
-![]((images/Analyst-in-the-Loop.png?raw=true))
+![](images/Analyst-in-the-Loop.png?raw=true)
