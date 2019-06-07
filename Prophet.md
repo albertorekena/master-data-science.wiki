@@ -1,5 +1,5 @@
 ## 1. Por qué surje
-Prophet es un modelo para realizar series temporales que se encuentra entre los ARIMA y los del tipo Random Forest o redes neuronales tipo RNN, los cuales sin ser propios de este campo ofrecen resultados más que aceptables. Por un lado, no es inmediato configurar un modelo ARIMA para obtener unos resultados razonables, previamente se deben conocer características intrísecas de la serie temporal que se estudia. Por otro lado, los modelos más generalistas son inflexibles a la hora de incorporar patrones de comportamiento propios de las series temporales.
+[Prophet](https://facebook.github.io/prophet/) es un modelo para realizar series temporales que se encuentra entre los ARIMA y los del tipo Random Forest o redes neuronales tipo RNN, los cuales sin ser propios de este campo ofrecen resultados más que aceptables. Por un lado, no es inmediato configurar un modelo ARIMA para obtener unos resultados razonables, previamente se deben conocer características intrísecas de la serie temporal que se estudia. Por otro lado, los modelos más generalistas son inflexibles a la hora de incorporar patrones de comportamiento propios de las series temporales.
 
 Por tanto, realizar una predicción temporal no es inmediato y es difícil de escalar, y es por ese motivo por el que aparece Prophet.
 
