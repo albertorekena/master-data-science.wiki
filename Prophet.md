@@ -10,7 +10,7 @@ Prophet realiza las predicciones como si simplemente estuviera realizando el aju
 * Su implementación es extremadamente rápida
 
 Al mismo tiempo, el core de Prophet:
-* Detecta automáticamente cambios en la tendencia sea ésta lineal o logística.
+* Detecta automáticamente cambios en la tendencia (trend) sea ésta lineal o logística.
 * Determina la estacionalidad anual utilizando Seriers de Fourier.
 * Trabaja la estacionalidad semanal con variables dummy.
 * Tiene en cuenta las vacaciones propias del país del que se está realizando la predicción.
