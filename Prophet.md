@@ -15,3 +15,4 @@ Al mismo tiempo, el core de Prophet:
 * Trabaja la estacionalidad semanal con variables dummy.
 * Tiene en cuenta las vacaciones propias del país del que se está realizando la predicción.
 
+## 3. Modelado Analyst-in-the-Loop
