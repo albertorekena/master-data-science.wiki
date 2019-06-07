@@ -7,6 +7,7 @@ Por tanto, realizar una predicción temporal no es inmediato y es difícil de es
 Prophet realiza las predicciones como si simplemente estuviera realizando el ajuste a una curva. Lo que lo aleja de los modelos típicos de las series temporales pero que le concede las siguientes ventajas respecto a estos:
 * Las observaciones no tienen por qué estar espaciadas regularmente. Se puede trabajar con NaN's.
 * No es necesario eliminar los outliers.
+* Su implementación es extremadamente rápida
 
 Al mismo tiempo, el core de Prophet:
 * Detecta automáticamente cambios en la tendencia sea ésta lineal o logística.
