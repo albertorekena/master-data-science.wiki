@@ -4,5 +4,6 @@
 4. [Cómo Ejecutar el Código](https://github.com/albertorekena/master-data-science/wiki/C%C3%B3mo-Ejecutar-el-C%C3%B3digo)
 5. [Análisis Exploratorio](https://github.com/albertorekena/master-data-science/wiki/An%C3%A1lisis-Exploratorio)
 6. [Prophet](https://github.com/albertorekena/master-data-science/wiki/Prophet)
-7. [Visualizaciones y Data Analysis](https://github.com/albertorekena/master-data-science/wiki/Visualizaciones-y-Data-Analysis)
-8. [Sobre los Autores](https://github.com/albertorekena/master-data-science/wiki/Sobre-los-Autores)
+7. [RNN](https://github.com/albertorekena/master-data-science/wiki/RNN)
+8. [Visualizaciones y Data Analysis](https://github.com/albertorekena/master-data-science/wiki/Visualizaciones-y-Data-Analysis)
+9. [Sobre los Autores](https://github.com/albertorekena/master-data-science/wiki/Sobre-los-Autores)
