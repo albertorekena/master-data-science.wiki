@@ -1,4 +1,4 @@
-Los datos utilizados en este proyecto tienen su origen en una empresa real, sin embargo *han sido transformados para mantener la privacidad*.
+Los datos utilizados en este proyecto tienen su origen en una empresa real, sin embargo **han sido transformados para mantener la privacidad**.
 
 En cuanto a los datos originales, sólo están disponibles para ciertos usuarios internos. La descarga de los mismos se consigue realizando peticiones desde una web interna a una base de datos tipo MongoDB, especificando el país y el rango de fechas. El resultado final de las peticiones genera ficheros de tipo csv.
 
