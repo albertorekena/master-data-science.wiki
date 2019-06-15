@@ -51,8 +51,7 @@ Para la previsión a dos meses vista, a partir de los datos disponibles, vemos e
 <br>
 <br>
 <img src="https://github.com/frmujica/TFM/raw/master/images/grafica5.png" width="auto">
-<br>
-<br>
+
 ||2017|2018|2019|
 |:---:|:---:|:---:|:---:|
 |Abril|NA|208379|**219.770**|
