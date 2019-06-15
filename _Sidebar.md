@@ -6,4 +6,5 @@
 6. [Prophet](https://github.com/albertorekena/master-data-science/wiki/Prophet)
 7. [RNN](https://github.com/albertorekena/master-data-science/wiki/RNN)
 8. [Visualizaciones y Data Analysis](https://github.com/albertorekena/master-data-science/wiki/Visualizaciones-y-Data-Analysis)
-9. [Sobre los Autores](https://github.com/albertorekena/master-data-science/wiki/Sobre-los-Autores)
+9. [Futuras Líneas de Trabajo](https://github.com/albertorekena/master-data-science/wiki/Futuras-L%C3%ADneas-de-Trabajo)
+10. [Sobre los Autores](https://github.com/albertorekena/master-data-science/wiki/Sobre-los-Autores)
