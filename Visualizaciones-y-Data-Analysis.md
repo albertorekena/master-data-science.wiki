@@ -29,8 +29,9 @@ Si tuviésemos acceso a los datos de los clientes, podríamos analizar cuales so
 <br>
 <br>
 Si entendemos la situación actual como la fecha “2019.03.01”, podemos ver como en Marzo de 2019 se recuperan por completo. Recuperando la tendencia del resto del año, al igual que su media tanto de envíos por mes como envíos por destino.
-
-> La empresa está obteniendo resultados positivos, resultado de una elaborada estrategia.
+<br>
+<br>
+**La empresa está obteniendo resultados positivos, resultado de una elaborada estrategia.**
 
 ## 4. Predicción
 
