@@ -10,7 +10,7 @@ Se encuentran disponibles para ser consultadas públicamente, a través de los s
 ## Comprensión del Pasado
 
 El histórico de datos abarca el periodo del “2017.05.01” al “2019.03.01”.
-<br></br>
+<br />
 <img src="https://github.com/frmujica/TFM/raw/master/images/grafica1.png" width="auto">
 
 Podemos ver en la gráfica, que a excepción de un bache para los meses de Noviembre de 2018, Diciembre 2018 y Febrero de 2019, el resto del los meses es bastante estable con tendencia al crecimiento.
