@@ -1,13 +1,13 @@
 Análisis de los envíos con destino a la unión Europea para el producto ('Product Code') "U".
 
-## Visualizaciones
+## 1. Visualizaciones
 
 Se encuentran disponibles para ser consultadas públicamente, a través de los siguientes enlaces:
 
 * [Tableu](https://public.tableau.com/profile/francisco8127#!/vizhome/TFM_15596026390350/Historia1)
 * [Altair](https://frmujica.github.io/analisis/)
 
-## Comprensión del Pasado
+## 2. Comprensión del Pasado
 
 El histórico de datos abarca el periodo del “2017.05.01” al “2019.03.01”.
 <br>
@@ -23,7 +23,7 @@ También observamos que los destinos con mayores envíos a los largo de las fech
 
 Si tuviésemos acceso a los datos de los clientes, podríamos analizar cuales son los clientes top en estos destinos, los sectores en los que se mueven, qué tipo de mercancía transporta y otras variables. Esto abriría la posibilidad a otro tipo de clientes del mismo sector aplicando recursos comerciales tales como mejora de precios o campañas específicas, por nombrar algunos.
 
-## Situación Actual
+## 3. Situación Actual
 <br>
 <img src="https://github.com/frmujica/TFM/raw/master/images/grafica2.png" width="auto">
 <br>
@@ -33,7 +33,7 @@ Si entendemos la situación actual como la fecha “2019.03.01”, podemos ver c
 <br>
 ```La empresa está obteniendo resultados positivos, resultado de una elaborada estrategia.```
 
-## Predicción
+## 4. Predicción
 
 El modelo generado con **Prophet**, se ha entrenado con el 80% de los datos y se ha testeado con el 20% restante, el cual nos ha ofrecido una métrica bastante alentadora con un margen de error aceptable inicialmente.
 <br>
