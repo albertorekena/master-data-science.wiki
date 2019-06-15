@@ -10,7 +10,8 @@ Se encuentran disponibles para ser consultadas públicamente, a través de los s
 ## Comprensión del Pasado
 
 El histórico de datos abarca el periodo del “2017.05.01” al “2019.03.01”.
-
+&nbsp;
+&nbsp;
 <img src="https://github.com/frmujica/TFM/raw/master/images/grafica1.png" width="auto">
 
 Podemos ver en la gráfica, que a excepción de un bache para los meses de Noviembre de 2018, Diciembre 2018 y Febrero de 2019, el resto del los meses es bastante estable con tendencia al crecimiento.
@@ -27,7 +28,7 @@ Si tuviésemos acceso a los datos de los clientes, podríamos analizar cuales so
 
 Si entendemos la situación actual como la fecha “2019.03.01”, podemos ver como en Marzo de 2019 se recuperan por completo. Recuperando la tendencia del resto del año, al igual que su media tanto de envíos por mes como envíos por destino.
 
-`La empresa está obteniendo resultados positivos, resultado de una elaborada estrategia.`
+```La empresa está obteniendo resultados positivos, resultado de una elaborada estrategia.```
 
 ## Predicción
 
