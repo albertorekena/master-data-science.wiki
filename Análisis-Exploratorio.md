@@ -1,4 +1,4 @@
-Los datos de partida de este proyecto se encuentran alojados en el directorio [Original-Data](https://github.com/albertorekena/master-data-science/tree/master/Data/Original-Data) del repositorio. Su estructura es:
+Los datos de partida de este proyecto se encuentran alojados en el directorio [/Data/Original-Data/](https://github.com/albertorekena/master-data-science/tree/master/Data/Original-Data) del repositorio. Su estructura es:
 * 23 Archivos tipo csv que contienen cada uno de ellos los datos recogidos en 1 mes, desde 2017.05 hasta 2019.03.
 * Cada uno de los 23 archivos ocupan entre 14 y 18 MB en memoria. En total son 349MB.
 * Sus variables son:
