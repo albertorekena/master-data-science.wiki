@@ -11,4 +11,4 @@ Las variables que finalmente se seleccionaron para la realizar este proyecto son
 * Weight → Peso del envío
 * Volumetric Weight → Peso volumétrico del envío
 
-
+En este repositorio, los datos con los que se ha trabajado, se encuentran en los directorios [/Data/](https://github.com/albertorekena/master-data-science/tree/master/Data) y [/Data/Original-Data/](https://github.com/albertorekena/master-data-science/tree/master/Data/Original-Data).
