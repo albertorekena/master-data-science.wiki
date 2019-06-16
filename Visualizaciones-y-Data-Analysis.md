@@ -54,7 +54,7 @@ Para la previsión a dos meses vista, a partir de los datos disponibles, vemos e
 
 ||2017|2018|2019|
 |:---:|:---:|:---:|:---:|
-|Abril|NA|208379|**219.770**|
-|Mayo|226713|222930|**222.930**|
+|Abril|NA|208379|**219770**|
+|Mayo|226713|222930|**222930**|
 
 Podemos ver en la comparativa una ligera mejora en las predicciones que se extraen del modelo. Lo cual no hace pensar que su media y varianza serán constantes con una tendencia de crecimiento lenta y constante.
