@@ -1,4 +1,4 @@
-La mejor predicción para el *producto estrella*, que es 'Product Code' U en Francia, se ha conseguido con Prophet con un MAPE = 28,26%.
+La mejor predicción de 2 meses para el *producto estrella*, que es 'Product Code' U en Francia, se ha conseguido con Prophet con un MAPE = 28,26%.
 
 Se ha realizado la misma predicción utilizando una RNN y se ha logrado de un MAPE = 34.25% en la última ejecución del notebook *03b.-Implementacion-RNN-a-df_U_FR.ipynb*. Este resultado, no sólo es peor, sino que tampoco es fijo. Esto se debe al funcionamiento interno propio de la RNN que ofrece cierta variabilidad en el resultado final cada vez que es ejecutado.
 
