@@ -6,4 +6,6 @@ En este proyecto, se van a realizar predicciones de envíos para una **empresa d
 * Fue diseñado para trabajar con datos parecidos a los que disponemos: de frecuencia diaria, en los que influyen los días laborables y determina un límite para el crecimiento de la predicción (saturating growth), lo que encaja muy bien en nuestro caso y hace que las predicciones sean más precisas.
 * Es fácil de tunear. Después de una primera predicción y obtención de visualizaciones, se pueden realizar ajustes y obtener los siguientes resultados en un espacio corto de tiempo.
 
+Una vez realizada la predicción con Prophet, también se hará con una **red neuronal tipo RNN** para comparar resultados.
+
 Por tanto, **el objetivo de este proyecto es obtener predicciones de envíos para las distintas categorías de productos y los distintos países de manera ágil** y, que desde un primer momento, se puedan considerar como válidas en la mayoría de los casos.
