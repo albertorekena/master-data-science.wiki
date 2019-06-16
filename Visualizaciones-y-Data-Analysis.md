@@ -4,8 +4,8 @@ Análisis de los envíos con destino a la unión Europea para el producto ('Prod
 
 Se encuentran disponibles para ser consultadas públicamente, a través de los siguientes enlaces:
 
-* [Tableu](https://public.tableau.com/profile/francisco8127#!/vizhome/TFM_15596026390350/Historia1)
-* [Altair](https://frmujica.github.io/analisis/)
+* [Tableu - "Predicción de Envíos para Empresa de Logística"](https://public.tableau.com/profile/francisco8127#!/vizhome/TFM_15596026390350/Historia1)
+* [Altair - "Predicción de Envíos para Empresa de Logística"](https://frmujica.github.io/analisis/)
 
 ## 2. Comprensión del Pasado
 
