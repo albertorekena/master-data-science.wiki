@@ -11,7 +11,7 @@ Los datos de partida de este proyecto se encuentran alojados en el directorio [/
 
 Una vez creado un único dataframe a partir de todos estos datos originales, se realizan en él básicamente 2 acciones:
 * Sustitución de NaN's de la variable 'Startclock Day', utilizando el método ffill, se rellena con la fecha del registro anterior.
-* Eliminamos todos los registros con fecha superior a '2019-04-01' de la variable 'Startclock Day', puesto que son envíos recolocados y distorsionan la información que podamos obtener del dataset.
+* Eliminamos todos los registros con fecha superior a '2019-03-31' de la variable 'Startclock Day', puesto que son envíos recolocados y distorsionan la información que podamos obtener del dataset.
 
 Nuestro objetivo en el proyecto a partir de este dataframe será realizar predicciones para cualquier país ('Destination Country') y producto ('Product Code') de manera automática.
 
