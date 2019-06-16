@@ -8,4 +8,4 @@ En este proyecto, se van a realizar predicciones de envíos para una **empresa d
 
 Una vez realizada la predicción con Prophet, también se hará con una **red neuronal tipo RNN** para comparar resultados.
 
-Por tanto, **el objetivo de este proyecto es obtener predicciones de envíos para las distintas categorías de productos y los distintos países de manera ágil** y, que desde un primer momento, se puedan considerar como válidas en la mayoría de los casos.
+Por tanto, **el objetivo de este proyecto es obtener predicciones de envíos de 2 meses para las distintas categorías de productos y los distintos países de manera ágil** y, que desde un primer momento, se puedan considerar como válidas en la mayoría de los casos.
