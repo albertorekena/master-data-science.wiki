@@ -10,4 +10,4 @@ A partir de un equipo con SO Windows 10 se ha instalado una máquina virtual en 
     * fbprophet → Realización de predicciones con Prophet.
     * statsmodels → Utilización de métricas para evaluación.
     * keras → Para creación de red neuronal.
-* Tableu para la visualización avanzada de datos, la cual se puede consultar [aquí](https://public.tableau.com/profile/francisco8127#!/vizhome/TFM_15596026390350/Historia1?publish=yes).
+* Tableau para la visualización avanzada de datos, la cual se puede consultar [aquí](https://public.tableau.com/profile/francisco8127#!/vizhome/TFM_15596026390350/Historia1?publish=yes).
