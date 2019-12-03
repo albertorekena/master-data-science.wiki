@@ -4,7 +4,7 @@ Análisis de los envíos con destino a la unión Europea para el producto ('Prod
 
 Se encuentran disponibles para ser consultadas públicamente, a través de los siguientes enlaces:
 
-* [Tableu - "Predicción de Envíos para Empresa de Logística"](https://public.tableau.com/profile/francisco8127#!/vizhome/TFM_15596026390350/Historia1)
+* [Tableau - "Predicción de Envíos para Empresa de Logística"](https://public.tableau.com/profile/francisco8127#!/vizhome/TFM_15596026390350/Historia1)
 * [Altair - "Predicción de Envíos para Empresa de Logística"](https://frmujica.github.io/analisis/)
 
 ## 2. Comprensión del Pasado
@@ -29,9 +29,6 @@ Si tuviésemos acceso a los datos de los clientes, podríamos analizar cuales so
 <br>
 <br>
 Si entendemos la situación actual como la fecha “2019.03.01”, podemos ver como en Marzo de 2019 se recuperan por completo. Recuperando la tendencia del resto del año, al igual que su media tanto de envíos por mes como envíos por destino.
-<br>
-<br>
-No parece que la empresa lo esté haciendo mal.
 
 ## 4. Predicción
 
